@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sky Cafe - Image Mapping Check</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    button { padding: 10px 16px; cursor: pointer; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <h2>Sky House Cafe - Image Mapping Check</h2>
+  <p>यह पेज केवल Firebase का डेटा पढ़ेगा। कोई बदलाव नहीं करेगा।</p>
+  <button id="checkBtn">Check Menu Images</button>
+  <button id="downloadBtn" disabled>Download Report</button>
+  <p id="status">शुरू करने के लिए Check Menu Images दबाएँ।</p>
+  <pre id="results"></pre>
+
+  <script type="module">
+    import { db } from "./firebase/firebase.js";
+    import {
+      collection, getDocs
+    } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    let report = [];
+
+    document.getElementById("checkBtn").addEventListener("click", async () => {
+      const status = document.getElementById("status");
+      const results = document.getElementById("results");
+      status.textContent = "Firebase से मेन्यू पढ़ रहे हैं...";
+      results.textContent = "";
+
+      try {
+        const snapshot = await getDocs(collection(db, "menu"));
+        report = snapshot.docs.map(doc => {
+          const d = doc.data();
+          return {
+            id: doc.id,
+            name: d.name || "",
+            category: d.category || "",
+            image: d.image || ""
+          };
+        });
+
+        const counts = {};
+        report.forEach(item => {
+          const path = item.image.trim();
+          if (path) counts[path] = (counts[path] || 0) + 1;
+        });
+
+        const repeated = report.filter(item =>
+          item.image && counts[item.image.trim()] > 1
+        );
+
+        status.textContent =
+          `कुल ${report.length} आइटम मिले। ` +
+          `${repeated.length} आइटम की इमेज दोहराई गई है।`;
+
+        results.textContent = JSON.stringify({
+          totalItems: report.length,
+          repeatedImageItems: repeated,
+          allItems: report
+        }, null, 2);
+
+        document.getElementById("downloadBtn").disabled = false;
+      } catch (error) {
+        status.textContent = "Error: " + error.message;
+      }
+    });
+
+    document.getElementById("downloadBtn").addEventListener("click", () => {
+      const blob = new Blob([JSON.stringify(report, null, 2)], {
+        type: "application/json"
+      });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "sky-cafe-menu-report.json";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>

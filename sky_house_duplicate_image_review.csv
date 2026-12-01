@@ -1,0 +1,44 @@
+name,category,document_id,current_image,suggested_image,confidence,note
+Chilli Garlic Rice,rice,r3TdLs31ShCxgs3FpTjp,../image/food/briyani.jpg,,Missing,No clearly matching separate image in ZIP
+Curd Rice,rice,U51WxgHG4vkeSDj7BrDd,../image/food/briyani.jpg,,Missing,No clearly matching separate image in ZIP
+Jeera Rice,rice,aWBll4jlUysEWkzUb2YP,../image/food/briyani.jpg,,Missing,No clearly matching separate image in ZIP
+Kashmiri Pulao,rice,ul9CDuvPcmZhRKMujTTj,../image/food/briyani.jpg,,Missing,No clearly matching separate image in ZIP
+Lemon Rice,rice,xv8PfNShgy0KBR7CJMdU,../image/food/briyani.jpg,,Missing,No clearly matching separate image in ZIP
+Schezwan Rice,rice,HU7wtoQbGmg1tlZBprFd,../image/food/briyani.jpg,,Missing,No clearly matching separate image in ZIP
+Steam Rice,rice,dMkjSqFncyRlfVA0tEF1,../image/food/briyani.jpg,,Missing,No clearly matching separate image in ZIP
+Veg Fried Rice,rice,Ns47qKhL962J1tggExex,../image/food/briyani.jpg,,Missing,No clearly matching separate image in ZIP
+Veg Pulao,rice,KjIBivgiTKOaHBELgYpf,../image/food/briyani.jpg,,Missing,No clearly matching separate image in ZIP
+Cheese Dosa,south indian,jjrOUy6tFE4eoVoz3gV2,../image/food/chole bhature.jpg,,Missing,No clearly matching separate image in ZIP
+Idli Sambhar,south indian,88pFEwZ0sB8dInbHg3SX,../image/food/chole bhature.jpg,,Missing,No clearly matching separate image in ZIP
+Masala Dosa,south indian,jb8CpdvYGLStq9ZcPztk,../image/food/chole bhature.jpg,,Missing,No clearly matching separate image in ZIP
+Masala Uttapam,south indian,gmFpEjQsvFPI6IjqDtEP,../image/food/chole bhature.jpg,,Missing,No clearly matching separate image in ZIP
+Mix Veg,north indian,f5EwMBHYBGLwppIFAOOe,../image/food/chole bhature.jpg,,Missing,No clearly matching separate image in ZIP
+Plain Dosa,south indian,IUjq5MhYuXqqy9S1rhoM,../image/food/chole bhature.jpg,,Missing,No clearly matching separate image in ZIP
+The Sky Special,main course,QrB9c5F2AinmP92WjUDk,../image/food/chole bhature.jpg,,Missing,No clearly matching separate image in ZIP
+Vada Sambhar,south indian,a8Kcq0goza0RMdFfYaHO,../image/food/chole bhature.jpg,,Missing,No clearly matching separate image in ZIP
+Veg Kolhapuri,north indian,je0qiF12tVoQmuLe1Aup,../image/food/chole bhature.jpg,,Missing,No clearly matching separate image in ZIP
+Cheese Corn Momos,momos,Mi4r9yGNX6n34I1PJoxR,../image/food/momos.jpg,,Missing,No clearly matching separate image in ZIP
+Fried Veg Momos,momos,xecRufVrxl2KqmYUXs6Z,../image/food/momos.jpg,,Missing,No clearly matching separate image in ZIP
+Schezwan Momos,momos,Bl6cle6QqGpVZwOmHnwR,../image/food/momos.jpg,,Missing,No clearly matching separate image in ZIP
+Veg Momos Steam,momos,jnWmJTn7nImdTymmcb8e,../image/food/momos.jpg,,Missing,No clearly matching separate image in ZIP
+Paneer Tikka,tandoor,VP4BL63VFZuPG96082Xj,../image/food/paneer-tikka.jpg,../image/food/paneer tikka.jpg.png,High,Exact dish match
+Tandoori Aloo,tandoor,vc1ktZUNlrSzR4wsvetw,../image/food/paneer-tikka.jpg,,Missing,No clearly matching separate image in ZIP
+Tandoori Mushroom,tandoor,ja2Ofq6RUAbJhX4A95wT,../image/food/paneer-tikka.jpg,,Missing,No clearly matching separate image in ZIP
+paneer tikka,,9EaUXaP4BMrE809c0kDV,../image/food/paneer-tikka.jpg,,Missing,No clearly matching separate image in ZIP
+Baby Corn Pizza,pizza,qz5NaaJaxpdEPk5xJl55,../image/food/pizza.jpg,,Missing,No clearly matching separate image in ZIP
+Corn Cheese Pizza,pizza,zMBR99u134sKjsq9vCTp,../image/food/pizza.jpg,,Missing,No clearly matching separate image in ZIP
+Farmhouse Pizza,pizza,A1AykHMlhYiNxUrXKLDh,../image/food/pizza.jpg,../image/food/farmhouse-pizza.jpg,High,Exact dish match
+Mushroom Pizza,pizza,tSDEpRwIcqlA622rRxNA,../image/food/pizza.jpg,,Missing,No clearly matching separate image in ZIP
+The Sky Special Pizza,pizza,WQOZCCJ0hWxxeYER9k5g,../image/food/pizza.jpg,,Missing,No clearly matching separate image in ZIP
+Veg Loaded Pizza,pizza,1UD7fkzc6gIHkkRLp5Hc,../image/food/pizza.jpg,../image/food/veg-supreme-pizza.jpg,Medium,Closest available loaded/vegetable pizza photo; confirm appearance
+Arrabbiata Pasta,pasta,lYQAZnmdgkDUPTDDUG6j,../image/food/red-pasta.jpg,,Missing,No clearly matching separate image in ZIP
+Veg Pink Sauce Pasta,pasta,a5Z2hgrot5BpKVDnlEHV,../image/food/red-pasta.jpg,,Missing,No clearly matching separate image in ZIP
+Veg Red Sauce Pasta,pasta,kXqWU3pGjJEtH1p42m84,../image/food/red-pasta.jpg,,Missing,No clearly matching separate image in ZIP
+Hakka Noodles,chinese,G20X0WUb2vSxeyT3XEB5,../image/food/veg noodles.jpg.png,,Missing,No clearly matching separate image in ZIP
+Schezwan Noodles,chinese,qET0ERWrl9VRItE6yI88,../image/food/veg noodles.jpg.png,,Missing,No clearly matching separate image in ZIP
+Veg Noodles,chinese,8R0G0wchBIIGWYA2CPQy,../image/food/veg noodles.jpg.png,,Missing,No clearly matching separate image in ZIP
+Veg Spring Roll,starter,2JljlwPS749M6YEKclti,../image/food/veg-spring-roll.jpg,../image/food/veg-spring-roll.jpg,High,Exact dish match; both records represent same dish in different categories
+Veg Spring Roll,chinese,vHZdH0qAQjV9LHVC5P9V,../image/food/veg-spring-roll.jpg,../image/food/veg-spring-roll.jpg,High,Exact dish match; both records represent same dish in different categories
+Alfredo Pasta,pasta,6lgtpz9XnVj1CqvguESt,../image/food/white sauce pasta.jpg.png,,Missing,No clearly matching separate image in ZIP
+Cheese Pasta,pasta,y7qlpcxx339dhq6ZSolL,../image/food/white sauce pasta.jpg.png,,Missing,No clearly matching separate image in ZIP
+Veg White Sauce Pasta,pasta,YisWlTvAf6Z1vZO1TdFK,../image/food/white sauce pasta.jpg.png,,Missing,No clearly matching separate image in ZIP

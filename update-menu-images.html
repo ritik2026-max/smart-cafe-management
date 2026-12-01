@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sky House Cafe – Menu Image Repair</title>
+  <style>
+    body{font:16px/1.5 system-ui,sans-serif;max-width:900px;margin:32px auto;padding:0 16px;color:#222}
+    button{padding:12px 18px;margin:8px 8px 8px 0;border:0;border-radius:8px;cursor:pointer;font-weight:600}
+    #preview{background:#e8eefc}#apply{background:#176b3a;color:white}button:disabled{opacity:.5;cursor:not-allowed}
+    pre{white-space:pre-wrap;background:#f5f5f5;padding:16px;border-radius:8px;min-height:120px}
+    .warning{background:#fff4d6;padding:12px;border-radius:8px}
+  </style>
+</head>
+<body>
+  <h1>Sky House Cafe – Menu Image Repair</h1>
+  <p class="warning"><b>Important:</b> Run Preview first. Apply changes only after reviewing the list. This page updates only the listed Firestore menu document IDs. Keep this maintenance folder out of the public customer menu deployment and remove it after use.</p>
+  <button id="preview">1. Preview image updates</button>
+  <button id="apply" disabled>2. Apply verified updates</button>
+  <pre id="log">Ready. Click Preview first.</pre>
+  <script type="module">
+    import { previewImageRepair, applyImageRepair } from "./update-menu-images.js";
+    const log = document.getElementById("log");
+    const apply = document.getElementById("apply");
+    document.getElementById("preview").addEventListener("click", async () => {
+      apply.disabled = true;
+      log.textContent = "Checking Firestore documents and image files…";
+      try {
+        const result = await previewImageRepair();
+        log.textContent = result.report;
+        apply.disabled = !result.ready;
+      } catch (e) { log.textContent = "Preview failed: " + (e?.message || e); }
+    });
+    apply.addEventListener("click", async () => {
+      apply.disabled = true;
+      if (!confirm("Apply the listed image path updates to Firestore now?")) { apply.disabled = false; return; }
+      log.textContent = "Updating Firestore… Please keep this page open.";
+      try {
+        const result = await applyImageRepair();
+        log.textContent = result.report;
+      } catch (e) { log.textContent = "Update failed: " + (e?.message || e); }
+    });
+  </script>
+</body>
+</html>
